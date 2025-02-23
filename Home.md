@@ -11,9 +11,9 @@ mv oc kubectl /usr/local/bin/
 tar xvf openshift-install-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
 mv openshift-install /usr/local/bin/
 
-###KeyGen
+### KeyGen
 
-###Installation
+### Installation
 openshift-install create install-config
 openshift-install create cluster
 openshift-install wait-for bootstrap-complete
