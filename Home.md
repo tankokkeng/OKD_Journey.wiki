@@ -14,16 +14,16 @@ mv openshift-install /usr/local/bin/
 ### KeyGen
 
 ### Installation
-openshift-install create install-config
-openshift-install create cluster
-openshift-install wait-for bootstrap-complete
-openshift-install create install-config
-openshift-install destroy cluster
-cp install-config.yaml.bak install-config.yaml
-openshift-install create manifests
-openshift-install create ignition-configs
-openshift-install create cluster
-openshift-install create cluster --log-level debug
+* openshift-install create install-config
+* openshift-install create cluster
+* openshift-install wait-for bootstrap-complete
+* openshift-install create install-config
+* openshift-install destroy cluster
+* cp install-config.yaml.bak install-config.yaml
+* openshift-install create manifests
+* openshift-install create ignition-configs
+* openshift-install create cluster
+* openshift-install create cluster --log-level debug
 
 
 cat .clusterapi_output/envtest.kubeconfig
