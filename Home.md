@@ -12,6 +12,7 @@ tar xvf openshift-install-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
 mv openshift-install /usr/local/bin/
 
 ### KeyGen
+* https://docs.okd.io/4.15/installing/installing_vsphere/ipi/ipi-vsphere-preparing-to-install.html
 
 ### Installation
 * openshift-install create install-config
