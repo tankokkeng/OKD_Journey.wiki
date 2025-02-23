@@ -38,9 +38,7 @@ sudo haproxy -c -f /etc/haproxy/haproxy.cfg
 ./openshift-install destroy cluster
 ./
 
-https://console.redhat.com/openshift/install/pull-secret
-https://www.linuxsysadmins.com/okd-cluster-openshift-installation/
-https://www.linuxsysadmins.com/single-node-okd-openshift-cluster/
+
 
 
 
@@ -53,3 +51,8 @@ cat ~/.ssh/id_rsa.pub
 
 sshKey: |
   ssh-rsa AAAAB3... your-public-key ... user@hostname
+
+### Useful Read
+* https://console.redhat.com/openshift/install/pull-secret
+* https://www.linuxsysadmins.com/okd-cluster-openshift-installation/
+* https://www.linuxsysadmins.com/single-node-okd-openshift-cluster/
