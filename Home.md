@@ -9,6 +9,21 @@ tar xvf openshift-client-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
 mv oc kubectl /usr/local/bin/
 
 tar xvf openshift-install-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
+mv openshift-install /usr/local/bin/
+
+###KeyGen
+
+###Installation
+openshift-install create install-config
+openshift-install create cluster
+openshift-install wait-for bootstrap-complete
+openshift-install create install-config
+openshift-install destroy cluster
+cp install-config.yaml.bak install-config.yaml
+openshift-install create manifests
+openshift-install create ignition-configs
+openshift-install create cluster
+openshift-install create cluster --log-level debug
 
 
 cat .clusterapi_output/envtest.kubeconfig
@@ -27,18 +42,7 @@ https://console.redhat.com/openshift/install/pull-secret
 https://www.linuxsysadmins.com/okd-cluster-openshift-installation/
 https://www.linuxsysadmins.com/single-node-okd-openshift-cluster/
 
-openshift-install create cluster
 
-openshift-install wait-for bootstrap-complete
-
-openshift-install create install-config
-
-openshift-install destroy cluster
-cp install-config.yaml.bak install-config.yaml
-openshift-install create manifests
-openshift-install create ignition-configs
-openshift-install create cluster
-openshift-install create cluster --log-level debug
 
 https://docs.okd.io/latest/installing/installing_bare_metal/upi/installing-bare-metal-network-customizations.html#installation-dns-user-infra_installing-bare-metal-network-customizations
 
