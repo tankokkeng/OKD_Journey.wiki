@@ -2,3 +2,43 @@ Welcome to the OKD_Journey wiki!
 
 Adding vCenter Certificate to Helper Node
 https://www.redhat.com/en/blog/installing-openshift-on-vmware-and-deploying-a-sample-application-part-1
+
+
+cat .clusterapi_output/envtest.kubeconfig
+
+rm -rf cat .clusterapi_output/envtest.kubeconfig
+
+
+test HA proxy config
+sudo haproxy -c -f /etc/haproxy/haproxy.cfg
+
+
+./openshift-install destroy cluster
+./
+
+https://console.redhat.com/openshift/install/pull-secret
+https://www.linuxsysadmins.com/okd-cluster-openshift-installation/
+https://www.linuxsysadmins.com/single-node-okd-openshift-cluster/
+
+openshift-install create cluster
+
+openshift-install wait-for bootstrap-complete
+
+openshift-install create install-config
+
+openshift-install destroy cluster
+cp install-config.yaml.bak install-config.yaml
+openshift-install create manifests
+openshift-install create ignition-configs
+openshift-install create cluster
+openshift-install create cluster --log-level debug
+
+https://docs.okd.io/latest/installing/installing_bare_metal/upi/installing-bare-metal-network-customizations.html#installation-dns-user-infra_installing-bare-metal-network-customizations
+
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa -N ""
+
+cat ~/.ssh/id_rsa.pub
+
+
+sshKey: |
+  ssh-rsa AAAAB3... your-public-key ... user@hostname
