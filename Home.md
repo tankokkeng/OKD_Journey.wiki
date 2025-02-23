@@ -57,3 +57,4 @@ sshKey: |
 * https://console.redhat.com/openshift/install/pull-secret
 * https://www.linuxsysadmins.com/okd-cluster-openshift-installation/
 * https://www.linuxsysadmins.com/single-node-okd-openshift-cluster/
+* https://www.youtube.com/watch?v=d03xg2PKOPg
