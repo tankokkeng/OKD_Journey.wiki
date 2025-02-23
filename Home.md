@@ -3,6 +3,13 @@ Welcome to the OKD_Journey wiki!
 Adding vCenter Certificate to Helper Node
 https://www.redhat.com/en/blog/installing-openshift-on-vmware-and-deploying-a-sample-application-part-1
 
+### Download Installer
+
+tar xvf openshift-client-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
+mv oc kubectl /usr/local/bin/
+
+tar xvf openshift-install-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
+
 
 cat .clusterapi_output/envtest.kubeconfig
 
