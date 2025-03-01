@@ -5,8 +5,8 @@ https://www.redhat.com/en/blog/installing-openshift-on-vmware-and-deploying-a-sa
 
 ### Download Installer
 
-> tar xvf openshift-client-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
-> mv oc kubectl /usr/local/bin/
+* > tar xvf openshift-client-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
+* > mv oc kubectl /usr/local/bin/
 
 > tar xvf openshift-install-linux-4.15.0-0.okd-2024-03-10-010116.tar.gz
 > mv openshift-install /usr/local/bin/
