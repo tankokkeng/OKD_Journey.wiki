@@ -1,5 +1,7 @@
 Welcome to the OKD_Journey wiki!
 
+Ensure the Master Node is 48GB. U have to edit the ingnition config
+
 Adding vCenter Certificate to Helper Node
 https://www.redhat.com/en/blog/installing-openshift-on-vmware-and-deploying-a-sample-application-part-1
 
