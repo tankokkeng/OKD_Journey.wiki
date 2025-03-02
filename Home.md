@@ -45,6 +45,16 @@ https://www.redhat.com/en/blog/installing-openshift-on-vmware-and-deploying-a-sa
 * openshift-install create cluster
 * openshift-install create cluster --log-level debug
 
+edit ignition yaml
+* > #master
+* > memoryMiB: 40960
+* > #bootstrap
+* > macAddr: "00:50:56:8f:e8:1d"
+* > #master
+* > macAddr: "00:50:56:8f:e7:fd"
+
+***
+
 
 cat .clusterapi_output/envtest.kubeconfig
 
